@@ -7,3 +7,7 @@ Prochaines phases : résolution interservices authentifiée, WebRTC/TURN, routag
 ```sh
 npm test
 ```
+
+## Version et politique de sécurité
+
+Version 0.1.0 (`package.json`). La console est servie avec la politique de `_headers` : scripts et styles de ce site uniquement, et la page ne parle qu'à sa propre API. `tests/policy.test.mjs` vérifie que la page la respecte.
